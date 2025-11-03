@@ -1,0 +1,53 @@
+# Python
+###################
+# Virtual Environment
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Project-specific
+###################
+# Log files
+*.log
+backend_log.txt
+
+# Temporary upload folder
+temp_uploads/
+
+# Generated diagram output
+diagram_generator/output/
+
+
+# Frontend / Node.js
+###################
+# Node.js dependencies
+frontend/node_modules/
+
+# Frontend build output (if you have one)
+# frontend/build/
+# frontend/dist/
+
+# Security
+###################
+# Environment variables - DO NOT commit these
+.env
+.env.*
+*.env
+
+# IDE & OS specific
+###################
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db

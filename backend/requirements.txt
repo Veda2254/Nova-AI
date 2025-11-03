@@ -1,0 +1,36 @@
+# Web Framework
+fastapi
+uvicorn
+python-multipart
+
+# Database & Data Handling
+mysql-connector-python
+pandas
+
+# Web Scraping & HTTP Requests
+requests
+beautifulsoup4
+lxml
+
+# PDF & Diagram Tools
+pypdf
+graphviz
+
+# Core LangChain Packages
+langchain
+langchain-core
+langchain-community
+
+# LangChain Integrations
+langchain-ollama
+
+# Vectorstore & Retriever Dependencies
+docarray
+rank_bm25
+
+# AI Models & Environment
+openai
+python-dotenv
+
+# Data Models
+pydantic

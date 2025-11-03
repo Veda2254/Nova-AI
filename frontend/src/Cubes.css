@@ -1,0 +1,125 @@
+/* Cubes.css - Fixed no scrolling version */
+:root {
+--col-gap: 2px;
+--row-gap: 2px;
+--cube-perspective: 1200px;
+--cube-face-border: 2px dashed #8A2BE2;
+--cube-face-bg: transparent;
+--cube-face-shadow: none;
+--nova-color: #F5F5DC; /* Warm white color */
+--nova-glow: 0 0 12px rgba(245, 245, 220, 0.8);
+}
+
+.cubes-animation-wrapper {
+position: fixed; /* Changed from absolute to fixed */
+top: 0;
+left: 0;
+width: 100vw; /* Use viewport units */
+height: 100vh; /* Use viewport units */
+z-index: 1;
+overflow: hidden; /* Prevent any overflow */
+background-color: #000000;
+pointer-events: auto;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+
+.cubes-scene {
+display: grid;
+width: 100%; 
+height: 100%;
+column-gap: var(--col-gap);
+row-gap: var(--row-gap);
+perspective: var(--cube-perspective);
+grid-auto-rows: 1fr;
+padding: 0;
+margin: 0; /* Ensure no margin */
+box-sizing: border-box;
+background-color: transparent;
+/* Remove max-width and max-height constraints that were causing issues */
+}
+
+.cube {
+position: relative;
+width: 100%;
+height: 100%;
+max-width: 50px;
+max-height: 50px;
+aspect-ratio: 1 / 1;
+transform-style: preserve-3d;
+transform-origin: center center;
+}
+
+.cube::before {
+content: '';
+position: absolute;
+top: -20px;
+right: -20px;
+bottom: -20px;
+left: -20px;
+pointer-events: none;
+}
+
+.cube-face {
+position: absolute;
+width: 100%;
+height: 100%;
+display: flex;
+align-items: center;
+justify-content: center;
+background: var(--cube-face-bg);
+border: var(--cube-face-border);
+box-shadow: var(--cube-face-shadow);
+opacity: 1;
+box-sizing: border-box;
+transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* NOVA cube styling - Warm white with enhanced glow and no transitions */
+.nova-cube .cube-face {
+background: var(--nova-color) !important;
+border: 1px solid var(--nova-color) !important;
+box-shadow: var(--nova-glow) !important;
+transition: none !important; /* Remove transitions for NOVA cubes */
+}
+
+/* Cube face positioning */
+.cube-face--top {
+transform: translateY(-50%) rotateX(90deg);
+}
+
+.cube-face--bottom {
+transform: translateY(50%) rotateX(-90deg);
+}
+
+.cube-face--left {
+transform: translateX(-50%) rotateY(-90deg);
+}
+
+.cube-face--right {
+transform: translateX(50%) rotateY(90deg);
+}
+
+.cube-face--front {
+transform: translateZ(50%);
+}
+
+.cube-face--back {
+transform: translateZ(-50%) rotateY(180deg);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+.cube {
+max-width: 40px;
+max-height: 40px;
+}
+}
+
+@media (max-width: 480px) {
+.cube {
+max-width: 30px;
+max-height: 30px;
+}
+}
