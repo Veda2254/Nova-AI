@@ -4,7 +4,8 @@ Nova AI is an intelligent, multi-modal assistant built with a FastAPI backend an
 
 The frontend features a clean, responsive design with a dynamic 3D cube animation background powered by GSAP.
 
-![Project Diagram](http://127.0.0.1:8000/diagram_generator/output/diagram_1758868211594.png)
+<img width="1919" height="906" alt="Screenshot 2025-09-26 114549" src="https://github.com/user-attachments/assets/bc00117f-0658-4cdc-a4fd-35c828842e2c" />
+
 
 ## Features
 
